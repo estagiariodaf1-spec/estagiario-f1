@@ -18,6 +18,8 @@ fontes:
 
 O presidente da FIA (Federação Internacional de Automobilismo), Mohammed Ben Sulayem, usou Brasil e México como alvo de uma piada sobre segurança durante o GP do Catar de Fórmula 1, neste sábado (28). A cena foi captada pelas câmeras da transmissão oficial da categoria logo após a classificação em Lusail.
 
+https://www.instagram.com/p/DgTDwSAp0AH/
+
 Ao encontrar George Russell, pole position, e Lando Norris, terceiro colocado no grid, Ben Sulayem agradeceu aos pilotos pela presença no Catar antes de fazer uma comparação com os dois países latino-americanos.
 
 "Qual é mais perigoso, correr aqui ou no México?", questionou o dirigente, que, na sequência, incluiu o Brasil na comparação. "Onde é mais seguro?"
