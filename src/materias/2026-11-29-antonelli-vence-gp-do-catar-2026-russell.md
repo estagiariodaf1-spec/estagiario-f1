@@ -16,34 +16,52 @@ fontes:
   - "https://www.formula1.com/en/video/2026-qatar-grand-prix-russell-leads-from-antonelli-as-piastri-grabs-p3-on-the-race-start.1883210402482432400"
 ---
 
-Kimi Antonelli vence o GP do Catar neste domingo (29), em Lusail, e chega à décima vitória na temporada 2026. George Russell, que liderava e parecia ter a corrida na mão, termina em segundo com o assoalho danificado, e Oscar Piastri completa o pódio.
+Kimi Antonelli vence o GP do Catar neste domingo (29), em Lusail, e chega à décima vitória na temporada 2026 da Fórmula 1. George Russell, que parecia ter a corrida nas mãos, tem a vitória comprometida por um pedaço de isopor preso ao assoalho de sua Mercedes e termina em segundo. Oscar Piastri completa o pódio.
 
-Russell sai da pole, domina o começo e chega a abrir 8s5 sobre o companheiro. O problema é um pedaço de placa de referência da pista (de poliestireno, o famoso isopor) preso no assoalho do carro dele. A placa foi destruída na primeira volta, quando Arvid Lindblad e Liam Lawson, ambos da Racing Bulls, se tocaram e Lindblad foi parar na brita.
+Russell larga da pole position, sustenta a liderança e chega a abrir mais de oito segundos de vantagem sobre o companheiro de equipe, que perde tempo nos boxes e no tráfego. O britânico, no entanto, carrega desde a segunda volta um pedaço de uma placa de referência de frenagem.
 
-## O que aconteceu com Russell
+Feita de poliestireno, o famoso isopor, a placa foi destruída ainda na primeira volta, quando Arvid Lindblad e Liam Lawson, ambos da Racing Bulls, se tocaram e Lindblad foi parar na brita.
 
-No pit stop da volta 34, um mecânico tenta arrancar o pedaço, a parada dura 10s3 e só sai parte do material. A Mercedes avisa que não conseguiu tirar todos os detritos, e o carro perde ritmo. Antonelli assume a ponta no último stint e ninguém mais ameaça a Mercedes.
+## Como um pedaço de isopor comprometeu a corrida de Russell
 
-E tem um detalhe: Antonelli oferece a vitória ao companheiro. Na volta 44, ele pergunta no rádio: "Me avisa se quiser que eu deixe ele passar no fim". A resposta do engenheiro Peter Bonnington: "Olhamos a situação, George está um pouco longe demais. Mas obrigado pela ideia". O italiano ainda repete o convite mais tarde, e a Mercedes nega de novo.
+Com o desempenho do carro comprometido, Russell vê sua vantagem sobre Antonelli desaparecer. Durante o pit stop da volta 34, um mecânico tenta retirar os detritos presos ao assoalho. A parada dura 10s3, mas a Mercedes consegue remover apenas parte do material.
 
-Russell chega a perguntar se o dano é da volta 2, e a equipe confirma que sim. Nos últimos giros, a diferença para o líder passa de 27 segundos.
+Antonelli assume a liderança após a segunda rodada de pit stops e abre vantagem com facilidade.
 
-## Mercedes manda parar a briga
+O italiano, porém, se oferece para devolver a posição ao companheiro, numa tentativa de ajudá-lo na disputa pelo vice-campeonato de pilotos.
 
-Nas primeiras voltas, Antonelli ataca duas vezes e Russell segura. O líder reclama no rádio: "Isso foi um pouco diferente da reunião de hoje, mas me digam como preferem correr". Toto Wolff responde: "Chega de disputar".
+Na volta 44, Antonelli pergunta à Mercedes pelo rádio se a equipe gostaria que ele deixasse Russell passar no fim da corrida. O engenheiro Peter Bonnington responde que o britânico está distante demais, mas agradece a iniciativa. O italiano volta a oferecer a posição mais tarde, e a Mercedes novamente recusa.
 
-Antes da corrida, o chefe da Mercedes já tinha repetido a regra da casa: "Não colidam". Russell, depois de conquistar a [pole do GP do Catar](/materias/classificacao-gp-do-catar-2026-grid/), tinha dito que os domingos "têm sido bem ruins". A última vitória do britânico foi no GP do Azerbaijão, em setembro. Neste domingo, a fase ruim continua.
+Antonelli cruza a linha de chegada com 31s4 de vantagem sobre Russell, a maior margem de vitória da temporada até aqui.
 
-## Piastri sobe, Ferrari se enrola
+## Mercedes manda parar a disputa
 
-Lando Norris faz uma largada ruim e cai de terceiro para sexto. Piastri aproveita e pula para o terceiro lugar, posição que mantém até o fim. Max Verstappen é o quarto, Norris fecha o top-5, e Lewis Hamilton, Charles Leclerc, Isack Hadjar, Lawson e Gabriel Bortoleto completam os dez primeiros.
+Antes de o problema no carro de Russell comprometer a disputa pela vitória, os dois pilotos da Mercedes protagonizam uma batalha pela liderança nas primeiras voltas.
 
-A Ferrari se atrapalha no pit lane na volta 16. A troca do pneu traseiro direito de Leclerc passa de 12 segundos e ele volta em 13º. Lindblad abandona, assim como Lance Stroll e Fernando Alonso, da Aston Martin.
+Antonelli tenta superar o companheiro, que sustenta a posição e reclama pelo rádio que a disputa estava diferente do que havia sido combinado na reunião antes da corrida. Toto Wolff, chefe da Mercedes, intervém e ordena que os dois parem de disputar posição.
 
-## Bortoleto pontua, Câmara repete melhor resultado
+Antes da corrida, Wolff já havia reforçado a principal regra da equipe: não colidir.
 
-Bortoleto faz a parada na volta 10 e aposta em dois stints longos, estratégia diferente da maioria. O virtual safety car (VSC) aparece logo depois e atrapalha o plano, mas o brasileiro termina em décimo, segura Oliver Bearman nas voltas finais e leva um ponto valioso para a Audi, que chega a dois pontos da Haas na briga dos construtores.
+Russell, após conquistar a [pole do GP do Catar](/materias/classificacao-gp-do-catar-2026-grid/), havia lamentado o desempenho nos domingos. Sem vencer desde o GP do Azerbaijão, em setembro, o britânico vê mais uma oportunidade escapar.
 
-Rafael Câmara, da Haas, larga em 18º (depois da [punição por atrapalhar Bortoleto na classificação](/materias/camara-punido-atrapalhar-bortoleto-catar/)) e termina em 16º. Em corrida sem incidentes, repete o melhor resultado da carreira, o mesmo de Las Vegas.
+## Piastri volta ao pódio e Ferrari se enrola
 
-A F1 volta no próximo fim de semana com o GP de Abu Dhabi, que encerra a temporada 2026.
+Lando Norris faz uma largada ruim e cai de terceiro para sexto. Oscar Piastri aproveita para assumir a terceira posição e conquista seu segundo pódio consecutivo.
+
+Max Verstappen termina em quarto e garante o vice-campeonato de pilotos. Norris fecha o top 5, seguido por Lewis Hamilton, Charles Leclerc, Isack Hadjar, Liam Lawson e Gabriel Bortoleto.
+
+A Ferrari volta a sofrer nos boxes. Na volta 16, um problema na troca do pneu traseiro direito de Leclerc faz sua parada durar 12s3, e o monegasco retorna à pista na 13ª posição.
+
+Apesar de uma corrida distante do ritmo das Mercedes, a equipe italiana garante o vice-campeonato de construtores com uma etapa de antecedência.
+
+Arvid Lindblad abandona com um vazamento hidráulico. A Aston Martin também registra um duplo abandono, com Lance Stroll sofrendo com dores nas costas e Fernando Alonso enfrentando um problema na bateria.
+
+## Bortoleto pontua e Câmara iguala melhor resultado na F1
+
+Gabriel Bortoleto antecipa sua primeira parada para a volta 10 e aposta em dois stints longos, adotando uma estratégia diferente da maioria dos adversários. A entrada do virtual safety car (VSC) logo depois prejudica o plano do brasileiro.
+
+Ainda assim, Bortoleto consegue se manter à frente de Oliver Bearman nas voltas finais e termina em décimo, conquistando um ponto importante para a Audi, que fica a apenas dois pontos da Haas na disputa pelo sétimo lugar no Mundial de Construtores.
+
+Rafael Câmara, da Haas, larga em 18º após a [punição por atrapalhar Bortoleto na classificação](/materias/camara-punido-atrapalhar-bortoleto-catar/) e termina em 16º. Em uma corrida sem grandes incidentes, o brasileiro iguala seu melhor resultado na Fórmula 1, obtido em Las Vegas.
+
+A Fórmula 1 volta no próximo fim de semana, com o GP de Abu Dhabi, no dia 6 de dezembro, que encerra a temporada 2026.
