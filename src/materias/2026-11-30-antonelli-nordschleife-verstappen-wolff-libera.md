@@ -1,5 +1,5 @@
 ---
-title: "Wolff topa ver Antonelli com Verstappen na Nordschleife"
+title: "Wolff libera Antonelli para correr com Verstappen em Nurburgring"
 linha_fina: "Chefe da Mercedes não vê problema em dupla com o holandês no Nürburgring, mas o italiano ainda não tem a licença da DMSB para a pista"
 date: 2026-11-30T10:04:21-03:00
 categoria: "F1"
