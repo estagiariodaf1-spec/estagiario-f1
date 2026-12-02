@@ -17,50 +17,48 @@ fontes:
   - "https://www.autosport.com/f1/news/max-verstappen-reveals-he-is-considering-2027-daytona-24-hours-entry/10877159/"
 ---
 
-Max Verstappen encontrou mais uma maneira de não tirar férias da pilotagem. O tetracampeão da Fórmula 1 teve sua participação confirmada nesta quarta-feira (2) nas 24 Horas de Daytona, nos Estados Unidos. A etapa abre a temporada 2027 do IMSA SportsCar Championship, entre os dias 28 e 31 de janeiro, com largada no sábado (30), às 15h40 de Brasília.
+Max Verstappen encontrou mais uma maneira de não tirar férias da pilotagem. O tetracampeão da Fórmula 1 teve a participação confirmada nesta quarta-feira (2) nas 24 Horas de Daytona, nos Estados Unidos. A prova abre a temporada 2027 do IMSA SportsCar Championship, de 28 a 31 de janeiro, com largada no sábado (30), às 15h40 de Brasília.
 
-Será a estreia do holandês na tradicional prova americana, a bordo do Mercedes-AMG GT3 #03 da Verstappen Racing, inscrito na GTD Pro, classe em que as equipes não são obrigadas a escalar pilotos amadores.
+Será a estreia do holandês na tradicional corrida americana, a bordo do Mercedes-AMG GT3 #03 da Verstappen Racing, inscrito na GTD Pro, classe em que as equipes não são obrigadas a escalar pilotos amadores.
 
-Vale explicar: como não estará na GTP, a classe dos protótipos mais rápidos, Verstappen não terá um carro para brigar pela vitória geral, mas sim pela vitória em sua categoria.
+Detalhe importante: os carros da GTD Pro são consideravelmente mais lentos que os protótipos da GTP. Na prática, Verstappen briga pela vitória na categoria, e não pela vitória geral.
 
 ## Velhos conhecidos, equipe nova
 
-Verstappen terá ao seu lado dois companheiros das 24 Horas de Nürburgring: Jules Gounon, piloto de fábrica da Mercedes-AMG, e Daniel Juncadella, amigo do holandês. Lucas Auer, que completou o quarteto na prova alemã, não fará parte da escalação em Daytona.
+Verstappen terá ao lado dois companheiros das 24 Horas de Nürburgring: Jules Gounon, piloto de fábrica da Mercedes-AMG, e Daniel Juncadella, amigo do tetracampeão. Lucas Auer, que completou o quarteto na prova alemã, fica de fora em Daytona.
 
-O carro, porém, não será operado pela Winward Racing, parceira do holandês na Nordschleife, mas pela Lone Star Racing, equipe do Texas comandada por AJ Petersen.
+O carro, porém, não será operado pela Winward Racing, parceira na Nordschleife, e sim pela Lone Star Racing, equipe do Texas comandada por AJ Petersen.
 
-A Lone Star disputa as 24 Horas de Daytona na GTD desde 2024 e tem como melhor resultado um sexto lugar, conquistado neste ano. A Winward, por sua vez, soma três vitórias na prova (2021, 2024 e 2026), todas na GTD. Como a classe tem exigências diferentes na composição das tripulações, a comparação direta com a GTD Pro não é das mais justas.
+A Lone Star disputa as 24 Horas de Daytona na GTD desde 2024 e tem como melhor resultado um sexto lugar, conquistado neste ano. A Winward soma três vitórias na prova (2021, 2024 e 2026), todas na GTD. Como as duas classes têm regras diferentes para a composição das tripulações, a comparação direta com a GTD Pro não é das mais justas.
 
 ## Já ganhou no simulador. Agora quer ganhar de verdade
 
-Verstappen nunca escondeu o desejo de disputar as grandes provas de endurance do automobilismo.
+Verstappen nunca escondeu a vontade de disputar as grandes provas de endurance.
 
-"Sempre disse que queria competir em todas as grandes corridas de 24 horas. Já assisto à corrida de 24 horas em Daytona há muitos anos, embora de casa", afirma o holandês.
+"Sempre disse que queria competir em todas as grandes corridas de 24 horas. Já assisto à corrida de 24 horas em Daytona há muitos anos, embora de casa", afirma.
 
 "Eu venci as 24 Horas de Daytona virtuais, então é claro que gostaria de vencer na vida real também. Vamos dar um passo de cada vez, mas esse é o objetivo e a razão pela qual estamos competindo."
 
-Se Verstappen é estreante em Daytona, seus companheiros sabem bem o caminho para a vitória. Gounon e Juncadella venceram juntos na GTD Pro em 2023.
+Se Verstappen é estreante em Daytona, os companheiros conhecem bem o caminho da vitória. Gounon e Juncadella venceram juntos na GTD Pro em 2023.
 
-Com seis participações na prova, Gounon já tem até um roteiro ideal para o domingo:
+Com seis participações na prova, Gounon já tem até o roteiro ideal para o domingo:
 
-"Meu cenário ideal seria passar o carro para o Max na última etapa e curtir um grande espetáculo junto com o Dani do box. Espero que possamos fazer isso acontecer."
+"Meu cenário ideal seria passar o carro para o Max no último stint e curtir um grande espetáculo junto com o Dani do box. Espero que possamos fazer isso acontecer."
 
-O conselho do francês é manter o carro inteiro e evitar problemas até as duas últimas horas de corrida.
+O conselho do piloto da Mercedes é manter o carro inteiro e fugir de problemas até as duas últimas horas de corrida.
 
-Juncadella, por sua vez, resume o tamanho da responsabilidade de dividir um carro com o tetracampeão: "As expectativas são sempre altas quando você corre ao lado de Max Verstappen, porque ele não está lá só para participar".
-
-Nenhuma novidade até aqui.
+Já Juncadella resume o tamanho da responsabilidade de dividir o carro com o tetracampeão: "As expectativas são sempre altas quando você corre ao lado de Max Verstappen, porque ele não está lá só para participar".
 
 ## A agenda de quem não sabe tirar férias
 
-O primeiro teste oficial está marcado para os dias 10 e 11 de dezembro, mas Verstappen não estará presente. Entre os compromissos do holandês está a gala de premiação da FIA (Federação Internacional de Automobilismo), em Xangai, no sábado (12), à qual comparecerá como vice-campeão da temporada 2026 da F1.
+O primeiro teste oficial está marcado para 10 e 11 de dezembro, mas Verstappen não vai. Um dos compromissos do holandês é a gala de premiação da FIA (Federação Internacional de Automobilismo), em Xangai, no sábado (12), à qual comparecerá como vice-campeão da temporada 2026 da F1.
 
-O Roar Before The 24, tradicional evento preparatório para Daytona, acontece entre os dias 22 e 24 de janeiro. A classificação está marcada para a quinta-feira (28).
+O Roar Before The 24, tradicional evento preparatório para Daytona, acontece de 22 a 24 de janeiro. A classificação está marcada para quinta-feira (28).
 
-Daytona será a segunda das quatro grandes provas de 24 horas que Verstappen deseja disputar. A primeira foi Nürburgring, neste ano, quando o carro chegou a liderar a corrida, mas terminou em 38º após um problema no semieixo comprometer as chances de vitória nas horas finais.
+Daytona será a segunda das quatro grandes provas de 24 horas que Verstappen quer disputar. A primeira foi Nürburgring, neste ano: o carro chegou a liderar, mas um problema no semieixo acabou com as chances de vitória nas horas finais, e o quarteto terminou em 37º.
 
-Falando em Nürburgring, o [chefe da Mercedes já deu sinal verde para Kimi Antonelli correr ao lado de Verstappen](/materias/antonelli-nordschleife-verstappen-wolff-libera/) na Nordschleife.
+Falando em Nürburgring, o [chefe da Mercedes já deu sinal verde para Kimi Antonelli correr ao lado de Verstappen na Nordschleife](/materias/antonelli-nordschleife-verstappen-wolff-libera/).
 
-Com Daytona confirmada e Spa entre as possibilidades, naturalmente surge a pergunta: e Le Mans?
+Com Daytona confirmada, restam Spa-Francorchamps e Le Mans na lista das quatro grandes provas de 24 horas que o holandês deseja disputar.
 
-Quem estava animado com essa possibilidade pode guardar a empolgação para 2028, pelo menos. Verstappen já avisou que não disputará a prova francesa em 2027.
+Pelo visto, o calendário de 24 etapas da Fórmula 1 não é suficiente para ocupar os fins de semana de Verstappen.
