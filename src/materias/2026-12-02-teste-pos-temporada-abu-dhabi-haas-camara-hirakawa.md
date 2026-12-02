@@ -1,5 +1,5 @@
 ---
-title: "Haas escala Câmara e Hirakawa no teste pós-temporada"
+title: "Haas confirma Câmara e Hirakawa em testes da F1 em Abu Dhabi"
 linha_fina: "Câmara fica com o carro dos pneus da Pirelli, Hirakawa com o dos jovens em Yas Marina, e Bearman está fora por ter largadas demais no currículo"
 date: 2026-12-02T08:46:29-03:00
 categoria: "F1"
