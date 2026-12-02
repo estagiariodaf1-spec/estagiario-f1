@@ -23,7 +23,7 @@ Será a estreia do holandês na tradicional corrida americana, a bordo do Merced
 
 Detalhe importante: os carros da GTD Pro são consideravelmente mais lentos que os protótipos da GTP. Na prática, Verstappen briga pela vitória na categoria, e não pela vitória geral.
 
-## Velhos conhecidos, equipe nova
+Velhos conhecidos, equipe nova
 
 Verstappen terá ao lado dois companheiros das 24 Horas de Nürburgring: Jules Gounon, piloto de fábrica da Mercedes-AMG, e Daniel Juncadella, amigo do tetracampeão. Lucas Auer, que completou o quarteto na prova alemã, fica de fora em Daytona.
 
@@ -31,7 +31,7 @@ O carro, porém, não será operado pela Winward Racing, parceira na Nordschleif
 
 A Lone Star disputa as 24 Horas de Daytona na GTD desde 2024 e tem como melhor resultado um sexto lugar, conquistado neste ano. A Winward soma três vitórias na prova (2021, 2024 e 2026), todas na GTD. Como as duas classes têm regras diferentes para a composição das tripulações, a comparação direta com a GTD Pro não é das mais justas.
 
-## Já ganhou no simulador. Agora quer ganhar de verdade
+Já ganhou no simulador. Agora quer ganhar de verdade
 
 Verstappen nunca escondeu a vontade de disputar as grandes provas de endurance.
 
@@ -43,22 +43,22 @@ Se Verstappen é estreante em Daytona, os companheiros conhecem bem o caminho da
 
 Com seis participações na prova, Gounon já tem até o roteiro ideal para o domingo:
 
-"Meu cenário ideal seria passar o carro para o Max no último stint e curtir um grande espetáculo junto com o Dani do box. Espero que possamos fazer isso acontecer."
+"Meu cenário ideal seria passar o carro para o Max na última etapa e curtir um grande espetáculo junto com o Dani do box. Espero que possamos fazer isso acontecer."
 
 O conselho do piloto da Mercedes é manter o carro inteiro e fugir de problemas até as duas últimas horas de corrida.
 
 Já Juncadella resume o tamanho da responsabilidade de dividir o carro com o tetracampeão: "As expectativas são sempre altas quando você corre ao lado de Max Verstappen, porque ele não está lá só para participar".
 
-## A agenda de quem não sabe tirar férias
+A agenda de quem não sabe tirar férias
 
-O primeiro teste oficial está marcado para 10 e 11 de dezembro, mas Verstappen não vai. Um dos compromissos do holandês é a gala de premiação da FIA (Federação Internacional de Automobilismo), em Xangai, no sábado (12), à qual comparecerá como vice-campeão da temporada 2026 da F1.
+O primeiro teste oficial está marcado para 10 e 11 de dezembro, mas Verstappen não vai. Um dos compromissos do holandês é a gala de premiação da FIA (Federação Internacional de Automobilismo), em Xangai, no sábado (12), onde ele estará como vice-campeão da temporada 2026 da F1.
 
 O Roar Before The 24, tradicional evento preparatório para Daytona, acontece de 22 a 24 de janeiro. A classificação está marcada para quinta-feira (28).
 
 Daytona será a segunda das quatro grandes provas de 24 horas que Verstappen quer disputar. A primeira foi Nürburgring, neste ano: o carro chegou a liderar, mas um problema no semieixo acabou com as chances de vitória nas horas finais, e o quarteto terminou em 37º.
 
-Falando em Nürburgring, o [chefe da Mercedes já deu sinal verde para Kimi Antonelli correr ao lado de Verstappen na Nordschleife](/materias/antonelli-nordschleife-verstappen-wolff-libera/).
+Falando em Nürburgring, o chefe da Mercedes já deu sinal verde para Kimi Antonelli correr ao lado de Verstappen na Nordschleife.
 
-Com Daytona confirmada, restam Spa-Francorchamps e Le Mans na lista das quatro grandes provas de 24 horas que o holandês deseja disputar.
+Na lista, faltam Spa-Francorchamps e Le Mans. Spa está nos planos para 2027. Le Mans, não: o próprio Verstappen já avisou que fica para depois.
 
-Pelo visto, o calendário de 24 etapas da Fórmula 1 não é suficiente para ocupar os fins de semana de Verstappen.
+Pelo visto, o calendário de 24 etapas da F1 em 2027 não é suficiente para ocupar os fins de semana de Verstappen.
