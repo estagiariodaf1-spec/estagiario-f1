@@ -16,24 +16,30 @@ fontes:
   - "https://www.formula1.com/en/latest/article/slater-to-drive-for-audi-in-abu-dhabi-post-season-test.vpzPMVWHL9FedzM0uZF9m"
 ---
 
-A Haas define quem vai ao teste pós-temporada de Abu Dhabi, que acontece em Yas Marina depois da corrida de domingo (6). Rafael Câmara fica com o carro de testes de pneus da Pirelli, Ryo Hirakawa com o carro reservado aos jovens pilotos, e Oliver Bearman não participa.
+A Haas definiu sua dupla para os testes de pós-temporada da Fórmula 1 em Abu Dhabi, que acontecem em Yas Marina após a corrida de domingo (6). Rafael Câmara assume o carro destinado aos testes de pneus da Pirelli, enquanto Ryo Hirakawa fica com o reservado aos jovens pilotos. Oliver Bearman não participa.
 
-## Por que Bearman fica de fora
+## Por que Bearman fica de fora?
 
-O regulamento da FIA (Federação Internacional de Automobilismo) permite dois carros por equipe no teste. Um serve para avaliar os pneus da temporada seguinte, e o outro é exclusivo para quem tem no máximo duas largadas em GPs na carreira.
+O regulamento da FIA (Federação Internacional de Automobilismo) permite que cada equipe utilize dois carros nos testes de pós-temporada. Um serve para avaliar os pneus da temporada seguinte, enquanto o outro é exclusivo para pilotos com, no máximo, duas largadas em GPs na carreira.
 
-Bearman passou (e muito) desse limite, então não pode pegar a vaga de jovem. A única vaga de pneus da Haas vai para Câmara, e não sobra nada para o britânico, que não perde espaço na equipe: [renovou com a Haas para 2027](/materias/bearman-renova-haas-2027/) e corre normalmente em Abu Dhabi.
+Bearman passou (e muito) desse limite. Como a Haas optou por dar a única vaga do teste de pneus a Câmara, o britânico fica de fora da programação. Isso não significa, porém, uma perda de espaço na equipe: Bearman [renovou com a Haas para 2027](https://estagiariodaf1.com.br/materias/bearman-renova-haas-2027/) e disputa normalmente o GP de Abu Dhabi.
 
-E tem um detalhe: Câmara também não caberia no carro dos jovens. Com São Paulo, Las Vegas, Catar e Abu Dhabi, ele chega ao teste com quatro largadas na conta, daí a vaga de pneus.
+E tem um detalhe: Câmara também não se encaixa nos critérios do teste de jovens pilotos. Após disputar os GPs de São Paulo, Las Vegas e Catar, o brasileiro deve chegar ao teste com quatro largadas na conta, considerando a corrida de Abu Dhabi.
 
 ## Câmara fecha a temporada colado na Haas
 
-O brasileiro já tem contrato de vários anos com a equipe a partir de 2027. Ele herdou o carro de Esteban Ocon em São Paulo, depois que o francês foi tirado do GP da Cidade do México (Hirakawa cobriu o resto daquele fim de semana), e abre mão do título da F2 para fazer as duas últimas corridas da F1 (chegou a liderar o campeonato por sete pontos).
+O brasileiro já tem um contrato de vários anos com a equipe a partir de 2027. Câmara assumiu o carro de Esteban Ocon em São Paulo, após a saída do francês durante o GP da Cidade do México, quando Hirakawa completou o fim de semana.
 
-Terminou em 20º no GP de São Paulo, em 16º no GP de Las Vegas e de novo em 16º no GP do Catar. O chefe de equipe Ayao Komatsu explica a lógica ao confirmar a decisão: "Agora vamos terminar a temporada juntos, o que é vantajoso para todos nós antes de uma entressafra relativamente curta e com a preparação para 2027 começando".
+Para disputar as duas últimas etapas da F1, o brasileiro abriu mão da disputa pelo título da Fórmula 2, campeonato que chegou a liderar por sete pontos.
+
+Câmara terminou em 20º no GP de São Paulo, em 16º no GP de Las Vegas e repetiu o resultado no GP do Catar. A participação nos testes de pós-temporada representa mais uma oportunidade de acumular quilometragem e estreitar a relação com os engenheiros da Haas antes de sua primeira temporada completa na categoria.
 
 ## Hirakawa tem uma largada e um ponto
 
-Hirakawa assumiu o lugar de Ocon no México, marcou ponto na estreia e tem uma largada na conta, então segue oficialmente como jovem piloto. O teste dá a ele quilometragem num carro atual, e a Haas ainda cruza os dados com o simulador. Também fortalece a ligação com a Toyota, parceira da equipe americana.
+Hirakawa substituiu Ocon no México e marcou um ponto logo na estreia. Com apenas uma largada na F1, o japonês ainda atende aos critérios de elegibilidade para o teste de jovens pilotos.
 
-O teste de Abu Dhabi é o último contato dos carros com a pista em 2026. As outras equipes ainda não fecharam suas escalações.
+A atividade permitirá que ele acumule quilometragem com um carro atual da categoria, além de fornecer à Haas dados que poderão ser comparados com o trabalho realizado no simulador.
+
+A participação do japonês também reforça a relação entre a equipe americana e a Toyota Gazoo Racing.
+
+Para Câmara, o teste será mais uma etapa da preparação para 2027. Afinal, quanto mais familiarizado estiver com o carro e com a equipe, menos trabalho terá de fazer quando a próxima temporada começar.
