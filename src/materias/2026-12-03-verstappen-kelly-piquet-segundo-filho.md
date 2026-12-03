@@ -1,6 +1,6 @@
 ---
 title: "Verstappen anuncia segundo filho com Kelly Piquet"
-linha_fina: "Casal revela a gravidez no Instagram na semana do GP de Abu Dhabi, a mesma do primeiro anúncio, feito em dezembro de 2024"
+linha_fina: "Casal revela a gravidez em post no Instagram na semana do GP de Abu Dhabi, dois anos depois do primeiro anúncio, e ainda não divulga data de nascimento"
 date: 2026-12-03T08:27:59-03:00
 categoria: "F1"
 palavra_chave: "Verstappen segundo filho"
@@ -14,22 +14,20 @@ fontes:
   - "https://www.formula1.com/en/latest/article/max-verstappen-and-kelly-piquet-announce-birth-of-baby-ahead-of-miami-grand.59yO92HUdGYz5uIFajPtmT"
 ---
 
-Max Verstappen e Kelly Piquet estão à espera do segundo filho juntos. O casal anunciou a gravidez nesta quinta-feira (3), em uma publicação no Instagram com a legenda: "Same place, two years later, and another little one on the way" (em tradução livre, "Mesmo lugar, dois anos depois, e mais um bebê a caminho").
+Max Verstappen vai ser pai de novo. O tetracampeão da F1 e Kelly Piquet anunciam nesta quinta-feira (3), em post no Instagram, que esperam o segundo filho do casal.
 
-A data prevista para o parto e o sexo do bebê ainda não foram divulgados.
+A legenda diz: "Mesmo lugar, dois anos depois, e mais um pequeno a caminho". A imagem mostra o casal com a pequena Lily, a primeira filha dos dois, e não há data prevista para o nascimento.
 
-## A família Verstappen-Piquet vai aumentar
+## Mesma época do ano, de novo
 
-O nascimento de Lily, primeira filha do casal, foi anunciado em 2 de maio de 2025, às vésperas do GP de Miami. Kelly, filha do tricampeão mundial de Fórmula 1 Nelson Piquet, já era mãe de Penelope, fruto de seu relacionamento anterior com o ex-piloto de F1 Daniil Kvyat.
+O aviso cai na semana da última etapa da temporada, o [GP de Abu Dhabi](/materias/gp-de-abu-dhabi-2026-horarios-onde-assistir/), no circuito de Yas Marina. E não é que já tinha acontecido? Em 2024, Verstappen e Kelly contaram que esperavam Lily também às vésperas da final em Abu Dhabi, e agora o holandês repete o roteiro.
 
-Verstappen e Kelly estão juntos desde 2020 e assumiram publicamente o relacionamento em 1º de janeiro de 2021, com uma foto tirada nos Lençóis Maranhenses, no Brasil.
+Lily nasceu em 2025, e o casal confirmou a chegada da bebê no fim de semana do GP de Miami. O novo bebê será irmão ou irmã de Lily e de Penelope, filha de Kelly com o ex-piloto Daniil Kvyat. Max já se descreveu como "bonus dad" (pai bônus, em tradução livre) da menina.
 
-A notícia também repercutiu nas redes sociais, com a Red Bull entre as equipes que parabenizaram o casal.
+## Reação e histórico do casal
 
-## Abu Dhabi, de novo
+A Red Bull é uma das primeiras a reagir, no X: "Mais um pequeno a caminho. Parabéns, Max e Kelly". A conta oficial da F1, a Racing Bulls e Lily Muni He, mulher de Alex Albon, também mandam os parabéns. Na primeira hora no ar, o post passa de 670 mil curtidas e 7 mil comentários.
 
-Curiosamente, não é a primeira vez que o casal escolhe a semana da decisão da temporada para anunciar uma gravidez.
+Kelly é filha do tricampeão mundial Nelson Piquet. Ela e Verstappen começaram a namorar em 2020 e assumiram o relacionamento no Instagram no Ano-Novo de 2021, com uma foto nos Lençóis Maranhenses, no Brasil. Desde então, Kelly aparece em boa parte das corridas e esteve ao lado dele nos quatro títulos, de 2021 a 2024.
 
-Em 6 de dezembro de 2024, Verstappen e Kelly revelaram que estavam à espera de Lily, pouco antes do GP de Abu Dhabi. Dois anos depois, a novidade chega novamente às vésperas da [última etapa do campeonato](/materias/gp-de-abu-dhabi-2026-horarios-onde-assistir/), no mesmo circuito de Yas Marina.
-
-A família Verstappen-Piquet parece ter sincronizado o planejamento familiar com o calendário da Fórmula 1.
+O piloto da Red Bull chega à corrida de domingo (6) com a cabeça em dois lugares: na pista e no enxoval.
