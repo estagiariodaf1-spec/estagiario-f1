@@ -18,6 +18,8 @@ Max Verstappen vai ser pai de novo. O tetracampeão da F1 e Kelly Piquet anuncia
 
 A legenda diz: "Mesmo lugar, dois anos depois, e mais um pequeno a caminho". A imagem mostra o casal com a pequena Lily, a primeira filha dos dois, e não há data prevista para o nascimento.
 
+https://www.instagram.com/p/Dgezo7QxkAe/
+
 ## Mesma época do ano, de novo
 
 O aviso cai na semana da última etapa da temporada, o [GP de Abu Dhabi](/materias/gp-de-abu-dhabi-2026-horarios-onde-assistir/), no circuito de Yas Marina. E não é que já tinha acontecido? Em 2024, Verstappen e Kelly contaram que esperavam Lily também às vésperas da final em Abu Dhabi, e agora o holandês repete o roteiro.
