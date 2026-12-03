@@ -1,5 +1,5 @@
 ---
-title: "Pilotos da F1 realizam tradicional jantar em Abu Dhabi"
+title: "Com Verstappen ausente, pilotos da F1 realizam tradicional jantar em Abu Dhabi"
 linha_fina: "Ainda nesta quinta-feira, Kimi Antonelli havia dito que pagaria a conta; Verstappen chegou a brincar que pediria o menu inteiro, mas não compareceu"
 date: 2026-12-03T18:27:16-03:00
 categoria: "F1"
