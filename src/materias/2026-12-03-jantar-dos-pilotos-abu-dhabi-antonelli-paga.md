@@ -19,6 +19,8 @@ fontes:
 
 Os pilotos da F1 realizaram, nesta quinta-feira (3), o tradicional jantar de fim de temporada em Abu Dhabi. Ainda na quinta-feira, Kimi Antonelli havia dito na coletiva de imprensa que pagaria a conta. Max Verstappen brincou que pediria o menu todo, mas, no fim, não compareceu. 
 
+Além do tetracampeão, outros dois pilotos não compareceram. Nico Hulkenberg, companheiro de Bortoleto na Audi, e o espanhol Fernando Alonso.
+
 ## Como surgiu o jantar dos pilotos
 
 A tradição nasce em 2022, quando Lewis Hamilton organiza um jantar de despedida para Sebastian Vettel, que ia se aposentar. O encontro reuniu os 20 pilotos em Abu Dhabi, em 17 de novembro, e foi o primeiro do tipo desde o GP da China de 2016. Hamilton conta que combinou tudo com os colegas no GP da Cidade do México.
