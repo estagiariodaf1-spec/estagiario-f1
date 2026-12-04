@@ -1,5 +1,5 @@
 ---
-title: "Verstappen lidera o TL1 do GP de Abu Dhabi; Bortoleto é 13º e Câmara é 18º"
+title: "Verstappen lidera TL1 do GP de Abu Dhabi sem usar pneus macios"
 linha_fina: "Verstappen faz 1:26.381 em Yas Marina, sem usar pneu macio, e ainda reclama no rádio. Bortoleto é 13º e Câmara é 18º"
 date: 2026-12-04T07:39:52-03:00
 categoria: "F1"
@@ -18,15 +18,33 @@ fontes:
   - "https://www.the-race.com/formula-1/abu-dhabi-f1-test-line-up/"
 ---
 
-Max Verstappen () foi o mais rápido do primeiro treino livre (TL1) do GP de Abu Dhabi, nesta sexta-feira (4), com 1:26.381. O piloto da Red Bull fez o tempo com pneus médios, sem tocar no macio, e reclamou no rádio de uma sensação estranha na direção.
+Max Verstappen (Red Bull) foi o mais rápido do primeiro treino livre (TL1) do GP de Abu Dhabi, nesta sexta-feira (4), em Yas Marina, palco da última etapa da temporada 2026 da Fórmula 1. O holandês registrou 1:26.381 com pneus médios, superando os adversários que recorreram aos macios.
 
-Completaram os cinco primeiros: Charles Leclerc (), +0.254, Lewis Hamilton (), +0.292, Oscar Piastri (), +0.326, Ayumu Iwasa (), +0.342.
+Charles Leclerc (Ferrari), a 0s254, e Lewis Hamilton (Ferrari), a 0s292, completaram o top 3, seguidos por Oscar Piastri (McLaren) e Ayumu Iwasa (Red Bull), destaque da sessão.
 
-Entre os brasileiros, Gabriel Bortoleto terminou em 13º, a 1.118 do líder, e Rafael Câmara em 18º, a 1.728.
+Verstappen lidera mesmo com reclamações
 
-E tem mais um brasileiro no radar: Felipe Drugovich não andou no TL1, mas volta a guiar um carro de F1 na próxima terça-feira (8), no teste de pós-temporada em Yas Marina. A Cadillac confirma o campeão da Fórmula 2 em 2022 na vaga de estreante (a regra obriga cada equipe a escalar um piloto com menos de duas largadas em GPs), no lugar de Colton Herta, que seria elegível. Zhou Guanyu fica com o carro de testes dos pneus de 2027 da Pirelli, e Sergio Pérez e Valtteri Bottas não participam do dia.
+Apesar de liderar boa parte do treino, Verstappen voltou a reclamar do comportamento da direção de sua Red Bull. Pelo rádio, o tetracampeão relatou dificuldades para fazer o carro virar em alta velocidade.
 
-Será o primeiro contato de Drugovich com um carro de 2026. De 2022 a 2025, ele foi terceiro piloto da Aston Martin, com sete aparições em treinos livres de GP, a última no GP da Hungria do ano passado. Hoje ele corre pela Andretti na Fórmula E, equipe do mesmo grupo (TWG Motorsports) da Cadillac. O chefe de equipe Marcin Budkowski explica a escolha: "Receber o Felipe no carro de estreante nos permite aproveitar a velocidade comprovada e a bagagem dele em monopostos".
+Lando Norris chegou a assumir a liderança com pneus macios, mas teve sua volta deletada por exceder os limites de pista na curva 16. O britânico terminou a sessão em oitavo.
+
+Vale lembrar que o TL1 foi disputado sob condições de temperatura pouco representativas das que os pilotos encontrarão na classificação e na corrida, realizadas no fim da tarde, com a transição para a noite.
+
+Vazamento prejudica Rafael Câmara
+
+Entre os brasileiros, Gabriel Bortoleto (Audi) terminou em 13º, a 1s118 do líder. O piloto chegou a ocupar a sétima posição durante a primeira metade da sessão, ainda com pneus duros.
+
+Rafael Câmara (Haas), por sua vez, perdeu boa parte do treino por conta de um vazamento de combustível. A equipe conseguiu resolver o problema e devolver o brasileiro à pista nos minutos finais da sessão.
+
+Reservas ganham espaço e equipes já pensam em 2027
+
+Quatro titulares ficaram de fora do primeiro treino livre: Isack Hadjar, George Russell, Fernando Alonso e Lance Stroll. Eles foram substituídos por Ayumu Iwasa, Frederik Vesti, Jak Crawford e Stoffel Vandoorne, respectivamente.
+
+Iwasa e Vesti aproveitaram a oportunidade e terminaram em quinto e sétimo, respectivamente.
+
+Mesmo na última etapa do campeonato, algumas equipes aproveitaram a sessão para testar componentes visando a temporada 2027. A Mercedes, por exemplo, levou à pista uma asa giratória semelhante à solução introduzida pela Ferrari no início do ano.
+
+A Fórmula 1 volta à pista nesta sexta-feira, às 10h de Brasília, para o segundo treino livre do GP de Abu Dhabi.
 
 ## Resultado do TL1
 
