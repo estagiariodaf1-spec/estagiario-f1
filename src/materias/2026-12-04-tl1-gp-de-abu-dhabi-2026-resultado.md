@@ -1,6 +1,6 @@
 ---
-title: "Verstappen lidera TL1 do GP de Abu Dhabi sem usar pneus macios"
-linha_fina: "Verstappen faz 1:26.381 em Yas Marina, sem usar pneu macio, e ainda reclama no rádio. Bortoleto é 13º e Câmara é 18º"
+title: "Câmara perde tempo de pista com problema no Haas e é 18º no TL1 de Abu Dhabi; Verstappen lidera"
+linha_fina: "Brasileiro tem pressão de combustível baixa e fica na garagem no meio do treino. Verstappen faz 1:26.381 sem usar o pneu macio, e Bortoleto é 13º"
 date: 2026-12-04T07:39:52-03:00
 categoria: "F1"
 palavra_chave: "TL1 GP de Abu Dhabi"
@@ -18,35 +18,45 @@ fontes:
   - "https://www.the-race.com/formula-1/abu-dhabi-f1-test-line-up/"
 ---
 
-Max Verstappen (Red Bull) foi o mais rápido do primeiro treino livre (TL1) do GP de Abu Dhabi, nesta sexta-feira (4), em Yas Marina, palco da última etapa da temporada 2026 da Fórmula 1. O holandês registrou 1:26.381 com pneus médios, superando os adversários que recorreram aos macios.
+Rafael Câmara perde tempo de pista no primeiro treino livre (TL1) do GP de Abu Dhabi, nesta sexta-feira (4). O Haas do brasileiro tem problema de pressão de combustível, e o carro fica recolhido na garagem, com a equipe trabalhando nele, na primeira metade da sessão.
 
-Charles Leclerc (Ferrari), a 0s254, e Lewis Hamilton (Ferrari), a 0s292, completaram o top 3, seguidos por Oscar Piastri (McLaren) e Ayumu Iwasa (Red Bull), destaque da sessão.
+Câmara volta a andar e termina em 18º, a 1.728 do líder, com 18 voltas. O companheiro Oliver Bearman, no outro Haas, fez 26 e é o 9º.
 
-Verstappen lidera mesmo com reclamações
+Max Verstappen foi o mais rápido, com 1:26.381. O piloto da Red Bull fez o tempo com pneus médios e nem tocou no macio, que a equipe guarda para o resto do fim de semana. Mesmo na frente, reclama no rádio de uma sensação estranha na direção e diz que o carro não vira bem em alta velocidade. Reclamou, liderou e nem precisou do macio.
 
-Apesar de liderar boa parte do treino, Verstappen voltou a reclamar do comportamento da direção de sua Red Bull. Pelo rádio, o tetracampeão relatou dificuldades para fazer o carro virar em alta velocidade.
+Completaram os cinco primeiros: Charles Leclerc (Ferrari), +0.254, Lewis Hamilton (Ferrari), +0.292, Oscar Piastri (McLaren), +0.326, e Ayumu Iwasa (Red Bull), +0.342. Kimi Antonelli (Mercedes) é o 6º, a 0.346. Iwasa e Vesti (7º, +0.642) são pilotos de reserva que aproveitaram a sessão para rodar nos carros da Red Bull e da Mercedes. Lando Norris é o 8º, a 0.676, e Pierre Gasly fecha o top 10, a 0.902. Carlos Sainz (Williams) foi quem mais rodou, com 29 voltas.
 
-Lando Norris chegou a assumir a liderança com pneus macios, mas teve sua volta deletada por exceder os limites de pista na curva 16. O britânico terminou a sessão em oitavo.
+Entre os brasileiros, Gabriel Bortoleto terminou em 13º, a 1.118 do líder, com 25 voltas pela Audi. Câmara, como dito, é o 18º.
 
-Vale lembrar que o TL1 foi disputado sob condições de temperatura pouco representativas das que os pilotos encontrarão na classificação e na corrida, realizadas no fim da tarde, com a transição para a noite.
+Outros pilotos que tiveram a sexta diferente:
+- Valtteri Bottas teve problema técnico no Cadillac, passou a maior parte do treino na garagem e fez só 7 voltas. É o 22º e último, a 5.021.
+- Fernando Alonso e Lance Stroll não andaram pela Aston Martin. Jak Crawford (21º) e Stoffel Vandoorne (20º) guiaram os carros. Para Crawford, era uma das corridas obrigatórias de piloto de reserva no lugar de Alonso. Vandoorne foi chamado para Stroll evitar rodar à toa depois da dor nas costas que sentiu no Catar. Foi a primeira vez do belga em uma sessão oficial desde o GP de Abu Dhabi de 2018.
 
-Vazamento prejudica Rafael Câmara
-
-Entre os brasileiros, Gabriel Bortoleto (Audi) terminou em 13º, a 1s118 do líder. O piloto chegou a ocupar a sétima posição durante a primeira metade da sessão, ainda com pneus duros.
-
-Rafael Câmara (Haas), por sua vez, perdeu boa parte do treino por conta de um vazamento de combustível. A equipe conseguiu resolver o problema e devolver o brasileiro à pista nos minutos finais da sessão.
-
-Reservas ganham espaço e equipes já pensam em 2027
-
-Quatro titulares ficaram de fora do primeiro treino livre: Isack Hadjar, George Russell, Fernando Alonso e Lance Stroll. Eles foram substituídos por Ayumu Iwasa, Frederik Vesti, Jak Crawford e Stoffel Vandoorne, respectivamente.
-
-Iwasa e Vesti aproveitaram a oportunidade e terminaram em quinto e sétimo, respectivamente.
-
-Mesmo na última etapa do campeonato, algumas equipes aproveitaram a sessão para testar componentes visando a temporada 2027. A Mercedes, por exemplo, levou à pista uma asa giratória semelhante à solução introduzida pela Ferrari no início do ano.
-
-A Fórmula 1 volta à pista nesta sexta-feira, às 10h de Brasília, para o segundo treino livre do GP de Abu Dhabi.
+E tem mais um brasileiro no radar: Felipe Drugovich também não andou no TL1, mas volta a guiar um carro de F1 na próxima terça-feira (8), no teste de pós-temporada em Yas Marina, pela Cadillac. Zhou Guanyu também guia pela equipe, e Sergio Pérez e Bottas não participam do dia.
 
 ## Resultado do TL1
 
-![F1](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261204-074508-b0e326.jpg)
-*Foto: Montagem*
+| Pos. | Piloto | Equipe | Tempo | Dif. |
+| --- | --- | --- | --- | --- |
+| 1º | Max Verstappen |  | 1:26.381 | – |
+| 2º | Charles Leclerc |  | – | +0.254 |
+| 3º | Lewis Hamilton |  | – | +0.292 |
+| 4º | Oscar Piastri |  | – | +0.326 |
+| 5º | Ayumu Iwasa |  | – | +0.342 |
+| 6º | Kimi Antonelli |  | – | +0.346 |
+| 7º | Frederik Vesti |  | – | +0.642 |
+| 8º | Lando Norris |  | – | +0.676 |
+| 9º | Oliver Bearman |  | – | +0.859 |
+| 10º | Pierre Gasly |  | – | +0.902 |
+| 11º | Carlos Sainz |  | – | +0.975 |
+| 12º | Arvid Lindblad |  | – | +0.999 |
+| 13º | Gabriel Bortoleto |  | – | +1.118 |
+| 14º | Nico Hülkenberg |  | – | +1.155 |
+| 15º | Franco Colapinto |  | – | +1.202 |
+| 16º | Liam Lawson |  | – | +1.370 |
+| 17º | Alexander Albon |  | – | +1.711 |
+| 18º | Rafael Câmara |  | – | +1.728 |
+| 19º | Sergio Pérez |  | – | +2.360 |
+| 20º | VAN |  | – | +2.383 |
+| 21º | Jak Crawford |  | – | +2.861 |
+| 22º | Valtteri Bottas |  | – | +5.021 |
