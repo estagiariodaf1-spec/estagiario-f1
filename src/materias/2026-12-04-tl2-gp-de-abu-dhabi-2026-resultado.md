@@ -6,7 +6,7 @@ categoria: "F1"
 palavra_chave: "TL2 GP de Abu Dhabi"
 autor: "Redação Estagiário da F1"
 imagem: "/images/uploads/2026-12-04-tl2-gp-de-abu-dhabi-2026-resultado.jpg"
-credito_imagem: "Arte: Estagiário da F1"
+credito_imagem: "Foto: McLaren/x"
 fontes:
   - "Cronometragem oficial do TL2 (dados ao vivo)"
 ---
