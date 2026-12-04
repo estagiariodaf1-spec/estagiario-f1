@@ -33,6 +33,12 @@ Jos Verstappen, pai de Max, publicou nesta sexta-feira (4) uma foto de Johan no 
 
 "Tão injusto. Descanse em paz, Johan", escreveu o ex-piloto de F1.
 
+![Print post Jos Verstappen](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261204-090122-5a073f.jpg)
+*Foto: Reprodução/insta*
+
 Victoria Verstappen, irmã de Max, também prestou homenagem ao tio, compartilhando uma foto dos dois dançando durante seu casamento, realizado neste ano.
 
 "Cedo demais, cedo demais. A vida pode ser muito injusta às vezes. Descanse em paz, querido Johan", escreveu.
+
+![Victoria Verstappen se despede de tio em story](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261204-090157-f4e2b3.jpg)
+*Foto: Reprodução/Insta*
