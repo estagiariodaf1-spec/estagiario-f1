@@ -6,7 +6,7 @@ categoria: "F1"
 palavra_chave: "Verstappen homenagem tio capacete"
 autor: "Redação Estagiário da F1"
 imagem: "/images/uploads/2026-12-04-verstappen-homenagem-tio-johan-capacete-abu-dhabi.jpg"
-credito_imagem: "Foto: F1"
+credito_imagem: "Foto: RedBull/Contentpool"
 fontes:
   - "https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343/"
   - "https://www.speedweek.com/en/a/formula-1/formula-1-star-max-verstappen-bereavement-uncle-has-died"
