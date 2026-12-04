@@ -1,6 +1,6 @@
 ---
-title: "Câmara perde tempo de pista com problema no Haas e é 18º no TL1 de Abu Dhabi; Verstappen lidera"
-linha_fina: "Brasileiro tem pressão de combustível baixa e fica na garagem no meio do treino. Verstappen faz 1:26.381 sem usar o pneu macio, e Bortoleto é 13º"
+title: "Verstappen lidera TL1 do GP de Abu Dhabi sem usar pneus macios"
+linha_fina: "Holandês lidera a primeira sessão de treinos em Yas Marina com pneus médios, à frente da dupla da Ferrari; Gabriel Bortoleto termina em 13º e Rafael Câmara enfrenta problemas na Haas"
 date: 2026-12-04T07:39:52-03:00
 categoria: "F1"
 palavra_chave: "TL1 GP de Abu Dhabi"
