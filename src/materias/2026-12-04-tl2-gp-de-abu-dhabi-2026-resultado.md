@@ -1,6 +1,6 @@
 ---
-title: "Norris lidera o TL2 do GP de Abu Dhabi; Bortoleto é P11, Câmara é P16"
-linha_fina: "Verstappen fica a 0.141 do líder e Gasly é chamado pelos comissários por atrapalhar Hülkenberg; Bortoleto é 11º e Câmara, 16º"
+title: "Norris supera Verstappen e lidera TL2 do GP de Abu Dhabi de F1"
+linha_fina: "Britânico coloca a McLaren na frente no último treino desta sexta-feira em Yas Marina; Gabriel Bortoleto termina em 11º e Rafael Câmara em 16º"
 date: 2026-12-04T11:00:16-03:00
 categoria: "F1"
 palavra_chave: "TL2 GP de Abu Dhabi"
@@ -18,19 +18,25 @@ fontes:
   - "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time"
 ---
 
-Lando Norris (McLaren) foi o mais rápido do TL2 do GP de Abu Dhabi, nesta sexta-feira (4), com 1:25.178.
+Lando Norris (McLaren) foi o mais rápido do segundo treino livre (TL2) do GP de Abu Dhabi de F1, nesta sexta-feira (4). O britânico marcou 1:25.178 e superou Max Verstappen (Red Bull), líder da primeira sessão do dia, por 0s141.
 
-Completaram os cinco primeiros: Max Verstappen (Red Bull Racing), +0.141, George Russell (Mercedes), +0.592, Charles Leclerc (Ferrari), +0.676, e Kimi Antonelli (Mercedes), +0.812. Isack Hadjar (Red Bull Racing) foi o 6º, a 0.836, e Oscar Piastri (McLaren), que chegou a liderar no começo da sessão, ficou em 7º, a 0.877.
+George Russell (Mercedes), Charles Leclerc (Ferrari) e Kimi Antonelli (Mercedes) completaram os cinco primeiros, seguidos por Isack Hadjar (Red Bull) e Oscar Piastri (McLaren). O australiano chegou a liderar no início da sessão e registrou um tempo que lhe garantiria a terceira posição, mas teve a volta excluída por exceder os limites de pista.
 
-Gabriel Bortoleto (Audi) terminou em 11º, a 1.302 do líder e três décimos à frente de Oliver Bearman (Haas). Rafael Câmara (Haas) foi o 16º, a 2.021.
+Entre os brasileiros, Gabriel Bortoleto (Audi) terminou em 11º, a 1s302 de Norris e três décimos à frente de Oliver Bearman (Haas). Rafael Câmara (Haas), que perdeu boa parte do TL1 por conta de um vazamento no carro, foi o 16º, a 2s021 do líder.
+Um treino mais representativo
+Disputado no fim da tarde, o TL2 apresentou condições de pista mais próximas das que os pilotos encontrarão na classificação e na corrida em Yas Marina.
 
-O tempo de Norris saiu perto da metade da sessão, quando as equipes começaram as simulações de classificação. Depois, com o sol se pondo, a segunda metade ficou para as simulações de corrida, com tanque cheio e tempos mais altos.
+Norris estabeleceu a melhor marca pouco antes da metade da sessão, quando as equipes colocaram os pneus macios para as simulações de classificação. Com o sol se pondo e a temperatura da pista caindo, os trabalhos passaram a se concentrar no ritmo de corrida, com mais combustível nos carros.
 
-E tem um detalhe: Pierre Gasly (Alpine), 9º no treino, é chamado pelos comissários por atrapalhar Nico Hülkenberg (Audi), 10º, que precisou sair da pista ao passar por ele na curva 3. A decisão não saiu até a publicação desta matéria.
+A sessão também ficou marcada por dois sustos envolvendo tráfego. Pierre Gasly (Alpine) atrapalhou Nico Hülkenberg (Audi), que precisou sair da pista para evitar uma colisão em alta velocidade. Lance Stroll (Aston Martin) protagonizou um incidente semelhante com Piastri.
 
-E isso conta: McLaren e Red Bull chegam à corrida final da temporada empatadas em pontos na terceira posição do Mundial de Construtores, com a Red Bull na frente por ter uma vitória a mais. Treino livre não vale ponto, mas a briga já começou.
+Os dois casos serão analisados pelos comissários.
+A briga pelo terceiro lugar
+McLaren e Red Bull chegam à última etapa da temporada empatadas em pontos na disputa pelo terceiro lugar do Mundial de Construtores, com a equipe austríaca levando vantagem no critério de desempate por ter uma vitória a mais.
 
-A F1 volta à pista neste sábado (5), com o TL3 às 7h30 (de Brasília) e a classificação às 11h.
+Treino livre não vale ponto, mas a disputa já começou.
+
+A F1 volta à pista neste sábado (5), com o terceiro treino livre às 7h30 e a classificação às 11h, ambos no horário de Brasília.
 
 ## Resultado do TL2
 
