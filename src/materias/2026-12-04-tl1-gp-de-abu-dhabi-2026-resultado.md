@@ -21,27 +21,5 @@ Rafael Câmara terminou em 18º, a 1.728 do líder.
 
 ## Resultado do TL1
 
-| Pos. | Piloto | Equipe | Tempo | Dif. |
-| --- | --- | --- | --- | --- |
-| 1º | Max Verstappen |  | 1:26.381 | – |
-| 2º | Charles Leclerc |  | – | +0.254 |
-| 3º | Lewis Hamilton |  | – | +0.292 |
-| 4º | Oscar Piastri |  | – | +0.326 |
-| 5º | Ayumu Iwasa |  | – | +0.342 |
-| 6º | Kimi Antonelli |  | – | +0.346 |
-| 7º | Frederik Vesti |  | – | +0.642 |
-| 8º | Lando Norris |  | – | +0.676 |
-| 9º | Oliver Bearman |  | – | +0.859 |
-| 10º | Pierre Gasly |  | – | +0.902 |
-| 11º | Carlos Sainz |  | – | +0.975 |
-| 12º | Arvid Lindblad |  | – | +0.999 |
-| 13º | Gabriel Bortoleto |  | – | +1.118 |
-| 14º | Nico Hülkenberg |  | – | +1.155 |
-| 15º | Franco Colapinto |  | – | +1.202 |
-| 16º | Liam Lawson |  | – | +1.370 |
-| 17º | Alexander Albon |  | – | +1.711 |
-| 18º | Rafael Câmara |  | – | +1.728 |
-| 19º | Sergio Pérez |  | – | +2.360 |
-| 20º | VAN |  | – | +2.383 |
-| 21º | Jak Crawford |  | – | +2.861 |
-| 22º | Valtteri Bottas |  | – | +5.021 |
+![F1](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261204-074508-b0e326.jpg)
+*Foto: mONTAGEM*
