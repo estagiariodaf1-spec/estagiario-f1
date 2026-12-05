@@ -24,6 +24,8 @@ A última classificação da temporada 2026 da Fórmula 1 teve um protagonista i
 
 E não foi por acaso. Hadjar liderou os três segmentos da classificação e foi o único piloto a baixar da marca de 1min24s em Yas Marina. Aos 22 anos, tornou-se o sétimo piloto diferente a conquistar uma pole nesta temporada, o 110º da história da Fórmula 1 e o primeiro a conseguir sua pole de estreia em Abu Dhabi.
 
+Hadjar também encerra uma hegemonia de mais de três anos e meio de Verstappen nas classificações da Red Bull. O último companheiro de equipe do holandês a conquistar uma pole position havia sido Sergio Pérez, no GP de Miami de 2023, há 1.309 dias.
+
 O tempo que garantiu a primeira posição veio logo na primeira tentativa do Q3, quando o francês colocou três décimos e meio sobre Max Verstappen. Hadjar não conseguiu melhorar na segunda saída, mas ninguém conseguiu superá-lo.
 
 Kimi Antonelli, último piloto a cruzar a linha de chegada, assegurou a segunda posição, a 0,117s do pole position. O campeão mundial superou o companheiro de Mercedes, George Russell, que terminou em terceiro.
