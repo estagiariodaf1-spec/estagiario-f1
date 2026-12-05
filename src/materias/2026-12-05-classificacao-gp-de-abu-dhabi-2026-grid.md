@@ -1,6 +1,6 @@
 ---
-title: "Hadjar crava a pole do GP de Abu Dhabi; Bortoleto e Câmara largam em 16º e 18º"
-linha_fina: "Francês lidera Q1, Q2 e Q3 e leva a primeira pole; Bortoleto para com falha no Q2 e sai em 16º, Câmara cai no Q1 e larga em 18º"
+title: "Hadjar conquista primeira pole da carreira na F1 no GP de Abu Dhabi"
+linha_fina: "Francês liderou Q1, Q2 e Q3 e superou as duas Mercedes; Bortoleto sofreu problema mecânico e terminou em 16º, enquanto Câmara foi o 18º"
 date: 2026-12-05T12:07:29-03:00
 categoria: "F1"
 palavra_chave: "classificação GP de Abu Dhabi"
@@ -20,47 +20,39 @@ fontes:
   - "https://racingnews365.com/oliver-bearman-under-investigation-after-max-verstappen-close-call"
 ---
 
-Isack Hadjar faz a primeira pole position da carreira no GP de Abu Dhabi. O francês da Red Bull crava 1:23.956 na classificação deste sábado (5), lidera Q1, Q2 e Q3 e é o único a baixar de 1:24 em Yas Marina. Aos 22 anos, vira o sétimo piloto diferente a largar na pole em 2026 e o primeiro a estrear na pole justamente em Abu Dhabi.
+A última classificação da temporada 2026 da Fórmula 1 teve um protagonista inédito: Isack Hadjar. O francês da Red Bull conquistou a primeira pole position da carreira neste sábado (5), no GP de Abu Dhabi, com o tempo de 1:23.956.
 
-O companheiro de equipe Max Verstappen fica a 0,061s de Hadjar no Q2, mas perde terreno no Q3, reclama de falta de aderência e termina em 4º.
+E não foi por acaso. Hadjar liderou os três segmentos da classificação e foi o único piloto a baixar da marca de 1min24s em Yas Marina. Aos 22 anos, tornou-se o sétimo piloto diferente a conquistar uma pole nesta temporada, o 110º da história da Fórmula 1 e o primeiro a conseguir sua pole de estreia em Abu Dhabi.
 
-E tem um detalhe: a primeira fila só se define na última volta. O campeão mundial Kimi Antonelli é o último a cruzar a linha e pula para 2º, a 0,117s de Hadjar, tirando a posição do companheiro de Mercedes George Russell, que não encaixa a volta final e fica em 3º.
+O tempo que garantiu a primeira posição veio logo na primeira tentativa do Q3, quando o francês colocou três décimos e meio sobre Max Verstappen. Hadjar não conseguiu melhorar na segunda saída, mas ninguém conseguiu superá-lo.
 
-Quem some é a McLaren. Lando Norris lidera o TL3 mais cedo neste sábado, mas na classificação a equipe aparece com Oscar Piastri em 5º e Norris em 7º, com Lewis Hamilton (6º) se metendo no meio dos dois. Charles Leclerc é o 8º pela Ferrari, e Arvid Lindblad e Liam Lawson, da Racing Bulls, fecham o top 10 em 9º e 10º. A McLaren mandou no treino e sumiu na hora que valia.
+Kimi Antonelli, último piloto a cruzar a linha de chegada, assegurou a segunda posição, a 0,117s do pole position. O campeão mundial superou o companheiro de Mercedes, George Russell, que terminou em terceiro.
 
-## Os brasileiros
+Verstappen, que havia ficado a apenas 0,061s de Hadjar no Q2, não conseguiu acompanhar o ritmo do companheiro na fase decisiva. O holandês reclamou da falta de aderência do carro pelo rádio e terminou em quarto.
 
-Gabriel Bortoleto tem um sábado para esquecer. Com nove minutos para o fim do Q2, ele para o Audi no meio da pista e relata falha hidráulica e no motor. A bandeira vermelha sai, vários pilotos abortam as voltas, e o brasileiro aparece furioso ao ver o carro parado. Ele é eliminado e larga em 16º.
+## McLaren perde força na hora que importa
 
-E isso conta na briga dos construtores: a Audi está dois pontos atrás da Haas na disputa pelo sétimo lugar e precisava dos dois carros bem. Nico Hülkenberg tem o tempo da primeira volta anulado por limite de pista e, mesmo pegando o vácuo de Antonelli, não entra no top 10. Fica em 12º.
+Depois de liderar os dois últimos treinos livres com Lando Norris, a McLaren não conseguiu repetir o desempenho na classificação.
 
-Rafael Câmara fica no Q1 e sai em 18º, com 1:26.458. Na Haas, Oliver Bearman é eliminado no Q2, em 14º, e a equipe é investigada por soltá-lo do box na frente de Verstappen, que precisa frear para não bater. O holandês reclama no rádio: "Isso foi definitivamente uma liberação insegura da Haas".
+Oscar Piastri terminou em quinto, seguido por Lewis Hamilton (Ferrari) e Norris. Charles Leclerc foi o oitavo, enquanto a dupla da Racing Bulls, Arvid Lindblad e Liam Lawson, completou os dez primeiros.
 
-A largada do GP de Abu Dhabi é neste domingo (6), às 10h (horário de Brasília).
+O resultado é especialmente importante para a disputa pelo terceiro lugar no Mundial de Construtores. Red Bull e McLaren chegam à última corrida do ano empatadas com 456 pontos, mas a equipe austríaca leva vantagem no critério de desempate pelo número de vitórias — e terá os dois carros à frente dos rivais no grid.
 
-## Resultado da classificação
+## Problema mecânico complica sábado de Bortoleto
 
-| Pos | Piloto | Equipe | Q1 | Q2 | Q3 |
-|---|---|---|---|---|---|
-| 1 | Isack Hadjar | Red Bull Racing | 1:24.544 | 1:24.110 | 1:23.956 |
-| 2 | Kimi Antonelli | Mercedes | 1:24.940 | 1:24.692 | 1:24.073 |
-| 3 | George Russell | Mercedes | 1:24.965 | 1:24.495 | 1:24.160 |
-| 4 | Max Verstappen | Red Bull Racing | 1:24.635 | 1:24.171 | 1:24.164 |
-| 5 | Oscar Piastri | McLaren | 1:25.028 | 1:24.360 | 1:24.222 |
-| 6 | Lewis Hamilton | Ferrari | 1:25.000 | 1:24.578 | 1:24.225 |
-| 7 | Lando Norris | McLaren | 1:25.303 | 1:24.534 | 1:24.309 |
-| 8 | Charles Leclerc | Ferrari | 1:24.980 | 1:24.648 | 1:24.390 |
-| 9 | Arvid Lindblad | Racing Bulls | 1:25.171 | 1:24.713 | 1:24.966 |
-| 10 | Liam Lawson | Racing Bulls | 1:25.375 | 1:25.053 | 1:25.219 |
-| 11 | Pierre Gasly | Alpine | 1:25.503 | 1:25.169 | - |
-| 12 | Nico Hülkenberg | Audi | 1:25.414 | 1:25.196 | - |
-| 13 | Franco Colapinto | Alpine | 1:25.738 | 1:25.320 | - |
-| 14 | Oliver Bearman | Haas F1 Team | 1:25.602 | 1:25.548 | - |
-| 15 | Carlos Sainz | Williams | 1:26.051 | 1:25.801 | - |
-| 16 | Gabriel Bortoleto | Audi | 1:25.476 | sem tempo | - |
-| 17 | Alexander Albon | Williams | 1:26.102 | - | - |
-| 18 | Rafael Câmara | Haas F1 Team | 1:26.458 | - | - |
-| 19 | Fernando Alonso | Aston Martin | 1:26.513 | - | - |
-| 20 | Lance Stroll | Aston Martin | 1:26.810 | - | - |
-| 21 | Valtteri Bottas | Cadillac | 1:26.851 | - | - |
-| 22 | Sergio Pérez | Cadillac | 1:26.994 | - | - |
+Gabriel Bortoleto teve sua classificação interrompida por um problema mecânico no Q2. Com nove minutos restantes na sessão, o brasileiro precisou estacionar o Audi na pista após relatar problemas no sistema hidráulico e no motor.
+
+O incidente provocou uma bandeira vermelha e encerrou prematuramente a participação de Bortoleto, que ficou com a 16ª posição.
+
+O problema veio em um momento particularmente inoportuno para a Audi, que chega à última etapa do campeonato apenas dois pontos atrás da Haas na disputa pelo sétimo lugar entre os construtores. Nico Hülkenberg, companheiro do brasileiro, também não avançou ao Q3 e terminou em 12º.
+
+## Câmara é eliminado no Q1
+
+Rafael Câmara não conseguiu avançar à segunda fase da classificação e terminou em 18º, com o tempo de 1:26.458.
+
+Seu companheiro de Haas, Oliver Bearman, avançou ao Q2, mas ficou em 14º. O britânico ainda foi alvo de uma investigação dos comissários por uma possível liberação insegura nos boxes, após Verstappen precisar frear para evitar uma colisão no pit lane.
+
+O GP de Abu Dhabi, última corrida da temporada 2026 da Fórmula 1, tem largada marcada para as 10h (horário de Brasília) deste domingo (6).
+
+![f1](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261205-122254-7c0c9b.jpg)
+*Foto: f1*
