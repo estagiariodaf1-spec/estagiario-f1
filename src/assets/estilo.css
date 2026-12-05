@@ -467,3 +467,7 @@ html.rolou.faixa-fora .gp-mini { transform: none; opacity: 1; pointer-events: au
   .seguir { border-radius: 0; margin: -20px 0 20px; }
   .mais-lidas { grid-template-columns: 1fr; }
 }
+
+/* Quebra de linha dos títulos (5/12): linhas equilibradas, sem primeira cheia e segunda curta; parágrafo sem palavra órfã */
+h1, h2, h3, .hero-titulo, .section-title { text-wrap: balance; }
+.texto p, .linha-fina, .hero p { text-wrap: pretty; }

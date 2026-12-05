@@ -3,6 +3,10 @@ layout: base.njk
 title: Ao vivo do Estagiário
 permalink: /ao-vivo/
 descricao: Minuto a minuto das sessões da Fórmula 1, com tabela, pneus, mapa da pista e o Estagiário comentando.
+eleventyComputed:
+  # foto da capa do Ao vivo (o robô grava src/_data/aovivo_capa.json quando o Pedro escolhe): vira a imagem do link no X/WhatsApp
+  imagem: "{{ aovivo_capa.imagem }}"
+  chamada: "{{ ('AO VIVO: ' + aovivo_capa.titulo) if aovivo_capa.titulo else '' }}"
 ---
 {% if site.aovivo_no_site %}
 <link rel="stylesheet" href="/assets/css/aovivo.css?v={{ versao }}">
