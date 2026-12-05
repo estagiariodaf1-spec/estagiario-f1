@@ -42,9 +42,13 @@ O resultado é especialmente importante para a disputa pelo terceiro lugar no Mu
 
 Gabriel Bortoleto teve sua classificação interrompida por um problema mecânico no Q2. Com nove minutos restantes na sessão, o brasileiro precisou estacionar o Audi na pista após relatar problemas no sistema hidráulico e no motor.
 
+https://x.com/EstagiariodaF1/status/2129222498671804830
+
 O incidente provocou uma bandeira vermelha e encerrou prematuramente a participação de Bortoleto, que ficou com a 16ª posição.
 
 O problema veio em um momento particularmente inoportuno para a Audi, que chega à última etapa do campeonato apenas dois pontos atrás da Haas na disputa pelo sétimo lugar entre os construtores. Nico Hülkenberg, companheiro do brasileiro, também não avançou ao Q3 e terminou em 12º.
+
+https://x.com/EstagiariodaF1/status/2129223247225118995
 
 ## Câmara é eliminado no Q1
 
