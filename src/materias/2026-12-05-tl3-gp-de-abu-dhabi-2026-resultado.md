@@ -34,3 +34,6 @@ Com McLaren, Mercedes e Red Bull separadas por pouco mais de dois décimos, a cl
 Vale lembrar, porém, que a queda de temperatura do asfalto com o pôr do sol pode alterar a relação de forças entre as equipes.
 
 A classificação do GP de Abu Dhabi acontece neste sábado (5), às 11h, pelo horário de Brasília. A corrida, que encerra a temporada 2026 da Fórmula 1, será disputada no domingo (6), às 10h.
+
+![F1](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261205-084336-105452.jpg)
+*Foto: F1*
