@@ -6,7 +6,7 @@ categoria: "F1"
 palavra_chave: "classificação GP de Abu Dhabi"
 autor: "Redação Estagiário da F1"
 imagem: "/images/uploads/2026-12-05-classificacao-gp-de-abu-dhabi-2026-grid.jpg"
-credito_imagem: "Foto: F1TV"
+credito_imagem: "Foto: RedBull"
 fontes:
   - "Cronometragem oficial da classificação (dados ao vivo)"
 ---
