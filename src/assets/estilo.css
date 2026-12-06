@@ -28,7 +28,7 @@ a.hero { color: white; }
               linear-gradient(90deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 60%);
 }
 .hero-carrossel .hero-content { position: absolute; left: 0; bottom: 0; top: 0; height: auto; justify-content: flex-end;
-  max-width: 640px; padding: 38px 38px 34px; box-sizing: border-box; }
+  width: 100%; max-width: 640px; /* largura fixa: sem ela a caixa encolhia junto com o título a cada nova quebra (6/12) */ padding: 38px 38px 34px; box-sizing: border-box; }
 .hero-carrossel .hero-content .tag { margin-bottom: 14px; }
 .hero-carrossel h1, .hero-carrossel .hero-titulo { font-size: 44px; }
 .hero-titulo { font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; line-height: .98; text-transform: uppercase; margin: 0; letter-spacing: .2px; }
