@@ -1,6 +1,6 @@
 ---
-title: "Verstappen vence GP de Abu Dhabi e dedica vitória ao tio"
-linha_fina: "Holandês passa Piastri na volta 57, chora na despedida de Lambiase e cumpre promessa à família; McLaren segue em 3º, mas Norris está sob investigação"
+title: "Verstappen vence GP de Abu Dhabi e se emociona em despedida de Lambiase e homenagem a tio"
+linha_fina: "Holandês supera Piastri na penúltima volta, dedica vitória ao tio falecido e encerra parceria de 11 temporadas com seu engenheiro de corrida. Bortoleto abandona e Câmara é 15º"
 date: 2026-12-06T12:44:41-03:00
 categoria: "F1"
 palavra_chave: "Verstappen vence GP de Abu Dhabi"
@@ -22,34 +22,58 @@ fontes:
   - "https://www.skysports.com/f1/news/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren"
 ---
 
-Max Verstappen venceu o GP de Abu Dhabi neste domingo (6), em Yas Marina, com uma ultrapassagem em Oscar Piastri na penúltima volta, e dedicou o triunfo ao tio Johan Geenen, que morreu nesta semana. O tetracampeão da Red Bull cruzou a linha 1s672 à frente do australiano da McLaren, e Kimi Antonelli, campeão de 2026, completou o pódio pela Mercedes.
+Max Verstappen encerrou a temporada 2026 da Fórmula 1 com uma atuação memorável. O tetracampeão venceu o GP de Abu Dhabi neste domingo (6), em Yas Marina, após ultrapassar Oscar Piastri na penúltima volta de uma corrida marcada por diferentes estratégias, problemas no carro e uma recuperação decisiva na reta final.
 
-Foi a quinta vitória do holandês no ano e a última ao lado do engenheiro Gianpiero Lambiase, num carro que parecia fora da briga. Verstappen largou em quarto, fez o pit stop cedo, na volta 15, e passou boa parte da prova sofrendo com os pneus médios.
+Foi a quinta vitória do holandês na temporada e a 76ª da carreira, mas com um significado especial: Verstappen dedicou o triunfo ao tio Johan Geenen, que morreu nesta semana, e encerrou com uma vitória sua parceria de 11 temporadas com o engenheiro Gianpiero Lambiase.
 
-## Verstappen passou quatro carros no fim
+Piastri cruzou a linha de chegada a 1s672 do vencedor, enquanto Kimi Antonelli, campeão mundial de 2026, completou o pódio pela Mercedes.
 
-Com pneus macios novos nas voltas finais, o piloto da Red Bull ultrapassou George Russell, Antonelli e Lando Norris, nessa ordem, e foi atrás de Piastri. Na volta 57 das 58, ele se meteu por dentro na curva 9 e tirou a liderança do australiano, que tinha herdado a ponta quando a McLaren desfez, na volta 52, a inversão de posições causada pelo pit stop. Cinco voltas depois, Verstappen passou.
+## De uma possível desistência à vitória
 
-A estratégia da McLaren, com apenas uma parada, tinha colocado os dois carros na frente e deixado Piastri a poucas voltas da primeira vitória do ano. E tem mais: a parada antecipada de Verstappen forçou a Mercedes a fazer duas, e ela acabou sem a ponta. Isack Hadjar, que largou na [pole](/materias/classificacao-gp-de-abu-dhabi-2026-grid/), perdeu potência e terminou em oitavo.
+Verstappen largou em quarto, mas precisou de apenas uma volta para superar George Russell e Isack Hadjar e assumir a segunda posição, atrás de Antonelli.
 
-## "Prometi à minha família que ia vencer por ele"
+A Red Bull foi a primeira a movimentar a estratégia entre os líderes, antecipando a parada do holandês para a volta 15. A aposta nos pneus médios, entretanto, não trouxe o rendimento esperado. Verstappen também enfrentou problemas na direção e chegou a cogitar o abandono.
 
-Logo depois da corrida, Verstappen explicou a emoção. Ele já tinha corrido o fim de semana inteiro com uma homenagem ao tio [no capacete](/materias/verstappen-homenagem-tio-johan-capacete-abu-dhabi/) e havia [faltado ao jantar dos pilotos](/materias/jantar-dos-pilotos-abu-dhabi-antonelli-paga/) na quinta-feira (3).
+Enquanto isso, a McLaren prolongou o primeiro stint de seus pilotos e colocou Norris e Piastri na disputa pela vitória com uma estratégia de apenas uma parada.
 
-"Foi uma semana muito emocional, perder um familiar ao longo da semana. Isso já foi muito difícil de aguentar, então eu prometi à minha família, minha tia, meus primos, que eu ia vencer por ele, e fiz isso hoje. Estou incrivelmente orgulhoso disso", disse.
+O cenário mudou quando Verstappen voltou aos boxes para colocar pneus macios. Com um ritmo superior ao dos adversários, o tetracampeão iniciou uma recuperação que definiria a corrida.
 
-Sobre a corrida, ele falou: "Corrida maluca, maluca. O meio da corrida foi muito difícil no pneu médio, então parecia que a gente estava fora. Mas no macio, no final, tivemos muito ritmo e pudemos atacar de novo."
+Superou Russell, Antonelli e Norris, chegando à reta final com apenas Piastri à sua frente. O australiano havia reassumido a liderança na volta 52, quando a McLaren desfez a inversão de posições provocada pela sequência de pit stops.
 
-## Despedida de Lambiase
+Na penúltima volta, Verstappen mergulhou por dentro na curva 9, tomou a liderança de Piastri e garantiu a vitória na última etapa do ano.
 
-Lambiase é engenheiro de Verstappen desde o GP da Espanha de 2016, quando o holandês estreou na Red Bull e venceu de cara. Ele vai para a McLaren, com a data exata da troca ainda em negociação entre as duas equipes, e será substituído por Tom Hart. No rádio, depois da bandeirada, o engenheiro disse: "Que conto de fadas lindo para resumir os últimos 11 anos. Muito obrigado, meu amigo."
+Hadjar, que havia conquistado a primeira pole position da carreira no sábado (5), perdeu terreno ao longo da prova e terminou em oitavo.
 
-Verstappen respondeu emocionado e chorou ao agradecer o parceiro (GP, as iniciais de Gianpiero, é como ele o chama). "E, ao mesmo tempo, eu sei que é minha última corrida com o GP, então tem muita emoção junta e também muita vontade de vencer hoje. Poder fazer isso foi simplesmente incrível", afirmou.
+## Uma promessa cumprida
 
-## McLaren segue em terceiro nos construtores, por enquanto
+A emoção de Verstappen após a bandeirada foi muito além do resultado esportivo.
 
-A vitória de Verstappen não bastou para a Red Bull ficar com o 3º lugar entre os construtores. As duas equipes chegaram empatadas com 456 pontos, e a McLaren somou 30 na corrida (2º e 4º), contra 29 da Red Bull.
+O holandês havia perdido o tio Johan na terça-feira (1º), faltado ao tradicional jantar dos pilotos e disputado todo o fim de semana com uma homenagem no capacete.
 
-Esse placar, porém, ainda não é definitivo: Norris é investigado por sair da pista e ganhar vantagem na disputa com Russell pelo 4º lugar. Uma punição o derrubaria para quinto e entregaria o terceiro lugar à Red Bull.
+Após a corrida, Verstappen revelou que havia prometido à família que venceria em Abu Dhabi em homenagem ao tio. O holandês declarou estar extremamente orgulhoso por ter conseguido cumprir a promessa em uma semana tão difícil.
 
-Entre os brasileiros, Gabriel Bortoleto abandonou com um problema hidráulico, o mesmo que já o tinha tirado da classificação de sábado (5). Rafael Câmara terminou em 15º, uma volta atrás.
+## O fim da era Verstappen e Lambiase
+
+O GP de Abu Dhabi também marcou o encerramento de uma das parcerias mais vitoriosas da Fórmula 1 contemporânea.
+
+Gianpiero Lambiase acompanha Verstappen como engenheiro de corrida desde o GP da Espanha de 2016, quando o holandês venceu logo em sua estreia pela Red Bull.
+
+De lá para cá, foram quatro títulos mundiais, dezenas de vitórias e uma relação que se tornou conhecida tanto pela sintonia entre os dois quanto pelas discussões no rádio.
+
+Lambiase seguirá para a McLaren, encerrando um ciclo de 11 temporadas ao lado do tetracampeão.
+
+Após a bandeirada, o engenheiro classificou a vitória como um final de conto de fadas para a trajetória da dupla. Verstappen não conteve as lágrimas ao agradecer ao companheiro de tantos anos.
+
+## McLaren e Red Bull disputam terceiro lugar nos construtores
+
+Apesar da vitória de Verstappen, a Red Bull terminou provisoriamente atrás da McLaren no Mundial de Construtores.
+
+As equipes chegaram a Abu Dhabi empatadas com 456 pontos. Com o segundo lugar de Piastri e o quarto de Norris, a McLaren somou 30 pontos, contra 29 da Red Bull, estabelecendo uma diferença de apenas um ponto.
+
+O resultado, entretanto, ainda depende da investigação envolvendo Norris, por uma possível vantagem obtida ao sair da pista durante a disputa com Russell.
+
+## Bortoleto abandona e Câmara termina em 15º
+
+Gabriel Bortoleto teve uma boa largada, ganhou cinco posições na primeira volta e chegou a figurar entre os dez primeiros. Entretanto, problemas mecânicos comprometeram sua corrida e provocaram o abandono na volta 39.
+
+Rafael Câmara, por sua vez, completou a última etapa da temporada na 15ª colocação, uma volta atrás do vencedor.
