@@ -26,6 +26,8 @@ Max Verstappen encerrou a temporada 2026 da Fórmula 1 com uma atuação memorá
 
 Foi a quinta vitória do holandês na temporada e a 76ª da carreira, mas com um significado especial: Verstappen dedicou o triunfo ao tio Johan Geenen, que morreu nesta semana, e encerrou com uma vitória sua parceria de 11 temporadas com o engenheiro Gianpiero Lambiase.
 
+https://x.com/EstagiariodaF1/status/2129589389173149756
+
 Piastri cruzou a linha de chegada a 1s672 do vencedor, enquanto Kimi Antonelli, campeão mundial de 2026, completou o pódio pela Mercedes.
 
 ## De uma possível desistência à vitória
