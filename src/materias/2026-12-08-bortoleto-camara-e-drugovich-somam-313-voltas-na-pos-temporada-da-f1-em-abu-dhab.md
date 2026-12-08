@@ -15,6 +15,9 @@ As atividades são divididas em dois programas. De um lado, a Pirelli utiliza os
 
 Bortoleto e Câmara integram o primeiro grupo, com 117 voltas pela Audi e 107 pela Haas, respectivamente. Drugovich, por sua vez, completa 118 voltas pela Cadillac no programa destinado aos jovens pilotos.
 
+![F1](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261208-110837-edb2a7.jpg)
+*Foto: F1*
+
 ## Bortoleto e Câmara já trabalham de olho em 2027
 
 Para os dois titulares brasileiros, o trabalho em Abu Dhabi já faz parte da preparação para a próxima temporada. A quilometragem acumulada e as avaliações dos pilotos ajudam a Pirelli a entender o comportamento dos compostos de 2027.
