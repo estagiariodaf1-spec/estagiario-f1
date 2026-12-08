@@ -1,5 +1,5 @@
 ---
-title: "Bortoleto, Câmara e Drugovich somam 342 voltas na pós-temporada F1"
+title: "Bortoleto, Câmara e Drugovich somam 342 voltas na pós-temporada F1 em Abu Dhabi"
 linha_fina: "Pilotos de Audi e Haas testam os pneus de 2027, e Drugovich estreia ao volante da Cadillac no teste de jovens pilotos da F1"
 date: 2026-12-08T10:34:57-03:00
 categoria: "F1"
