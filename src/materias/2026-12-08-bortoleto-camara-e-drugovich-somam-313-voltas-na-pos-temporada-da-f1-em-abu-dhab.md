@@ -48,6 +48,8 @@ A situação piora quando Lewis Hamilton assume o mesmo carro na segunda metade 
 
 Hamilton só consegue voltar ao circuito na última hora de atividades e encerra o dia com apenas 20 voltas, o menor número entre os 27 participantes, na última colocação.
 
+https://pbs.twimg.com/media/HZBkeNxXEAAoUPt?format=png&name=small
+
 O contraste fica por conta de Dino Beganovic. Sem enfrentar os mesmos problemas no segundo carro da Ferrari, o jovem sueco completa 152 voltas, mais do que qualquer outro piloto nos testes.
 
 ## Hadjar lidera, mas os tempos ficam em segundo plano
