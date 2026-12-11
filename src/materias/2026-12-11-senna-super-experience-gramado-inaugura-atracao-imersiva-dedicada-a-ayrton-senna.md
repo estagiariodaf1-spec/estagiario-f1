@@ -25,7 +25,15 @@ Logo na entrada, o visitante recebe uma credencial personalizada e cria seu pró
 
 Entre os primeiros atrativos está uma réplica da McLaren MP4/4, carro com o qual Senna conquistou seu primeiro título mundial, em 1988. Antes de chegar a Gramado, a réplica foi exibida em Interlagos durante o GP de São Paulo de 2026.
 
+![Senna](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261211-185612-8927b9.jpg)
+*Foto: Senna*
+
 O espaço também recria uma antiga sala de estar brasileira, com televisão de tubo transmitindo corridas históricas, decoração de época e até aromas de pão e café. A ideia é resgatar a memória das manhãs de domingo em que milhões de brasileiros acompanhavam a Fórmula 1.
+
+![Sala Senna anos 80](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261211-190954-441a76.jpg)
+*Foto: Sala Senna*
+
+
 
 ## Simuladores de F1, realidade virtual e um capacete de quatro metros
 
@@ -35,9 +43,15 @@ Um dos destaques é uma réplica de quatro metros de altura do icônico capacete
 
 Na parte dedicada às pistas, simuladores permitem experimentar a pilotagem em circuitos históricos, disputar largadas e enfrentar condições de chuva com recursos de realidade virtual.
 
+![F1](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261211-191156-25074c.jpg)
+*Foto: F1*
+
 Mônaco e Donington Park, palcos de algumas das atuações mais memoráveis de Senna na Fórmula 1, também fazem parte da experiência.
 
 Outra atividade remete à primeira vitória do brasileiro em Interlagos, em 1991. Os visitantes podem tentar erguer uma réplica do troféu daquela corrida, com peso adaptado para representar o esforço físico de Senna, que completou a prova enfrentando problemas no câmbio e cruzou a linha de chegada com apenas a sexta marcha disponível.
+
+![Trofeu Senna91](https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/materias/20261211-191307-8b7098.jpg)
+*Foto: Trofeu Senna 91*
 
 O percurso pelas pistas termina com uma celebração de pódio, utilizando projeções e uma representação holográfica de Ayrton Senna.
 
