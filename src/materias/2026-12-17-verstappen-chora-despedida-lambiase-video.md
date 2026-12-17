@@ -21,6 +21,8 @@ fontes:
 
 Max Verstappen chorou ao assistir a um vídeo retrospectivo da parceria com Gianpiero Lambiase na Fórmula 1. A cena foi divulgada nesta quinta-feira (17), em uma entrevista da dupla a David Coulthard para a Viaplay, streaming sueco que transmite a F1 na Holanda.
 
+
+
 Coulthard (ex-piloto de F1) exibiu os melhores momentos dos dois juntos, com as comunicações de rádio de cada fase. O tetracampeão ficou visivelmente emocionado e precisou de uns instantes para se recompor. Lambiase, ao lado dele, elogiou o material: "Esse é um dos melhores vídeos que já vi". O ex-piloto escocês ainda comentou: "Posso ver uma lágrima no seu olho".
 
 E tem um detalhe: o vídeo não escondeu a treta. Além dos quatro títulos conquistados juntos, de 2021 a 2024, teve também as discussões dos dois no rádio durante o GP da Hungria de 2024.
@@ -28,6 +30,10 @@ E tem um detalhe: o vídeo não escondeu a treta. Além dos quatro títulos conq
 ## Presente com recado para a McLaren
 
 Verstappen aproveitou o momento para zoar o engenheiro. Entregou a Lambiase uma foto do pódio do GP do Catar de 2023, corrida que o holandês venceu com Lando Norris e Oscar Piastri logo atrás, nas duas McLarens. A explicação do piloto: "Esse é para [pendurar] no escritório de engenharia. Para assegurar que eles sempre se lembrem de quem é o melhor piloto".
+
+https://x.com/EstagiariodaF1/status/2133499943230788002
+
+https://fkmywflqajeitcsyxfoa.supabase.co/storage/v1/object/public/fotos/videos/20261217-134108-d781c5.mp4
 
 O recado faz sentido porque Lambiase vai trabalhar na McLaren. Ele se despediu da Red Bull na terça-feira (15), quando começou um período de afastamento (a chamada gardening leave) que vai até 1º de julho de 2027. Nessa data, assumirá o cargo de Chief Racing Officer (diretor de operações de corrida), subordinado ao chefe de equipe Andrea Stella.
 
