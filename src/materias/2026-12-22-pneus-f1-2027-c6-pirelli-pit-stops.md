@@ -1,6 +1,6 @@
 ---
-title: "Pneus da F1 2027 trazem o C6 e miram mais pit stops"
-linha_fina: "Pirelli diz que 70% das corridas de 2026 foram de uma parada só e muda a construção do pneu; tempos do teste em Abu Dhabi não servem de régua"
+title: "Pneus da F1 2027: Pirelli traz de volta C6 e mira mais pit stops"
+linha_fina: "Fabricante de pneus da F1 diz que 70% das corridas de 2026 foram de uma parada só e muda a construção do pneu"
 date: 2026-12-22T11:21:30-03:00
 categoria: "F1"
 palavra_chave: "pneus F1 2027"
